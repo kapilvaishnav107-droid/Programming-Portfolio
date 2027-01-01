@@ -1,7 +1,7 @@
 public class MultiplyTwoNumbers {
     public static int multiplyTwoNumbers(int a,int b){
         int result=a*b;
-        return (result);
+        return result;
     }
     public static void main(String[] args) {
         int a=10;
